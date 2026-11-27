@@ -1,0 +1,7 @@
+Record ID,Board ID,Timestamp,Result,Defect Class,Confidence,Severity,"BBox (X, Y, W, H)",Operator Feedback
+1,uploaded-board,2026-09-08 14:04:15.363333,FAIL,mouse_bite,0.945,warning,"0.1875, 0.2917, 0.0938, 0.125",Pending
+1,uploaded-board,2026-09-08 14:04:15.363333,FAIL,open_circuit,0.982,critical,"0.5312, 0.4583, 0.125, 0.0833",Pending
+2,SN-VRD-90214-A,2026-09-08 15:45:21.932685,FAIL,mouse_bite,0.945,warning,"0.1172, 0.1367, 0.0586, 0.0586",Pending
+2,SN-VRD-90214-A,2026-09-08 15:45:21.932685,FAIL,open_circuit,0.982,critical,"0.332, 0.2148, 0.0781, 0.0391",Pending
+3,SN-VRD-90214-A,2026-09-08 15:47:48.438519,FAIL,mouse_bite,0.945,warning,"0.1172, 0.1367, 0.0586, 0.0586",CONFIRMED_TRUE_POSITIVE
+3,SN-VRD-90214-A,2026-09-08 15:47:48.438519,FAIL,open_circuit,0.982,critical,"0.332, 0.2148, 0.0781, 0.0391",Pending

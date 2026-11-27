@@ -1,0 +1,36 @@
+# PCB Defect Detection Training Configuration
+model:
+  name: "yolov11" # yolov11 | yolov8x | yolov10 | faster_rcnn_senet
+  weights: "yolo11n.pt"
+  imgsz: 640
+  attention: "cbam" # none | cbam | senet
+
+dataset:
+  path: "data/pcb/data.yaml"
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  classes:
+    - missing_hole
+    - mouse_bite
+    - open_circuit
+    - short_circuit
+    - spur
+    - spurious_copper
+    - missing_component
+    - misalignment
+
+training:
+  epochs: 50
+  batch_size: 16
+  learning_rate: 0.001
+  optimizer: "AdamW"
+  weight_decay: 0.0005
+  device: "0" # or "cpu"
+  patience: 10
+  save_period: 5
+
+mlflow:
+  enabled: true
+  experiment_name: "PCB_Defect_Inspection"
+  tracking_uri: "http://localhost:5000"

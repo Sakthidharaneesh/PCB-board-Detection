@@ -1,0 +1,13 @@
+path: ai/data
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: missing_hole
+  1: mouse_bite
+  2: open_circuit
+  3: short_circuit
+  4: spur
+  5: spurious_copper
+  6: missing_component
+  7: misalignment

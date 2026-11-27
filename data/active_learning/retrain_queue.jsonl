@@ -1,0 +1,1 @@
+{"timestamp": "2026-09-08T15:47:48.537239", "inspection_id": 3, "image_path": "/static/4903c7eae67446f185456a3cc92d83c6.png", "original_defect": "mouse_bite", "operator_decision": "CONFIRMED_TRUE_POSITIVE", "corrected_defect": "mouse_bite", "bbox": [0.1172, 0.1367, 0.0586, 0.0586], "notes": ""}
